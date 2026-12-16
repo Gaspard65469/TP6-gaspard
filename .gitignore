@@ -1,0 +1,9 @@
+.env
+.env.*
+!.env.example
+target/
+*.class
+*.bak
+*.tmp
+.idea/
+.vscode/
